@@ -1,0 +1,6 @@
+name: "trip_planner"
+title: "旅行规划"
+description: "触发词「帮我规划旅行」。把「想出去玩」变成一张能直接照着走的行程表：每天去哪、怎么去、花多少、带什么，全部落到纸面。"
+category: "Life"
+include_in_prompt: true
+version: "0.1.0"
